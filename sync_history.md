@@ -1521,3 +1521,4 @@
 - [Hourly Sync] Latest run: 2026-11-29 10:49:46 (UTC+8)
 - [Hourly Sync] Latest run: 2026-11-29 19:31:10 (UTC+8)
 - [Hourly Sync] Latest run: 2026-11-30 03:57:05 (UTC+8)
+- [Weekly Combined Sync] Latest run: 2026-11-30 06:37:09 (UTC+8)
